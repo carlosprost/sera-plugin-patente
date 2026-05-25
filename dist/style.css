@@ -1,0 +1,148 @@
+/* Estilos Premium para Formateador de Patentes 🚗 */
+
+/* Contenedor general en la celda */
+.patente-celda-wrapper {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2px 0;
+  width: 100%;
+}
+
+/* Base de la Chapa Patente */
+.patente-plate {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Inter', 'Roboto', 'Courier New', monospace;
+  font-weight: 900;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  border-radius: 5px;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.25), 
+              inset 0 1px 1px rgba(255, 255, 255, 0.2), 
+              inset 0 -1px 2px rgba(0, 0, 0, 0.4);
+  position: relative;
+  overflow: hidden;
+  user-select: none;
+  border: 1px solid #1e293b;
+  box-sizing: border-box;
+}
+
+/* Patente Argentina Tradicional (AAA 111) */
+.patente-plate.patente-classic {
+  background: linear-gradient(135deg, #111827 0%, #030712 100%);
+  color: #f8fafc;
+  padding: 4px 10px;
+  border: 2px solid #e2e8f0;
+  min-width: 90px;
+  height: 28px;
+  font-size: 14px;
+  line-height: 1;
+  text-shadow: 1px 1px 0px #000, 
+               -1px -1px 0px #000, 
+               1px -1px 0px #000, 
+               -1px 1px 0px #000, 
+               0 2px 3px rgba(255, 255, 255, 0.15);
+}
+
+/* Patente Mercosur Argentina (AA 111 AA) */
+.patente-plate.patente-mercosur {
+  background: linear-gradient(180deg, #f8fafc 0%, #e2e8f0 100%);
+  color: #0f172a;
+  border: 1.5px solid #94a3b8;
+  min-width: 110px;
+  height: 32px;
+  font-size: 13px;
+  padding: 0;
+  border-radius: 4px;
+}
+
+/* Franja Azul Superior Mercosur */
+.patente-mercosur-header {
+  background: linear-gradient(90deg, #1d4ed8 0%, #2563eb 100%);
+  width: 100%;
+  height: 9px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4px;
+  box-sizing: border-box;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.15);
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+/* Bandera Argentina sutil */
+.patente-mercosur-flag {
+  width: 10px;
+  height: 6px;
+  background: linear-gradient(180deg, #7dd3fc 0%, #7dd3fc 33%, #ffffff 33%, #ffffff 66%, #7dd3fc 66%, #7dd3fc 100%);
+  border-radius: 1px;
+  box-shadow: 0 0.5px 1px rgba(0, 0, 0, 0.2);
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.patente-mercosur-flag::after {
+  content: '';
+  width: 1.5px;
+  height: 1.5px;
+  background-color: #fbbf24;
+  border-radius: 50%;
+  position: absolute;
+}
+
+/* Texto ARGENTINA en cabecera */
+.patente-mercosur-title {
+  color: #ffffff;
+  font-size: 6px;
+  font-weight: 900;
+  letter-spacing: 0.8px;
+  line-height: 1;
+  text-shadow: 0.5px 0.5px 0.5px rgba(0, 0, 0, 0.3);
+  margin: 0 auto;
+}
+
+/* Emblema Mercosur */
+.patente-mercosur-emblem {
+  color: #ffffff;
+  font-size: 5px;
+  font-weight: bold;
+  opacity: 0.9;
+  letter-spacing: 0;
+}
+
+/* Cuerpo del texto Mercosur */
+.patente-mercosur-body {
+  margin-top: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: calc(100% - 9px);
+  letter-spacing: 2px;
+  font-size: 13px;
+  font-weight: 900;
+  color: #020617;
+  text-shadow: 0.5px 0.5px 0px rgba(255, 255, 255, 0.8), 
+               0 1.5px 2px rgba(0, 0, 0, 0.15);
+}
+
+/* Badge para Patente Inválida */
+.patente-badge-invalida {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  background: rgba(239, 68, 68, 0.08);
+  border: 1px solid rgba(239, 68, 68, 0.25);
+  color: #f87171;
+  padding: 3px 8px;
+  border-radius: 4px;
+  font-size: 11px;
+  font-weight: 600;
+}

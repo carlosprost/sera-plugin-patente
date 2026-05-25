@@ -1,0 +1,10 @@
+{
+  "id": "sera-plugin-patente",
+  "name": "Formateador de Patentes 🚗",
+  "version": "1.0.0",
+  "description": "Valida patentes argentinas tradicionales y Mercosur. Formatea las celdas dibujando la chapa patente metálica real con tipografía oficial y relieve 3D.",
+  "author": "WolfTeI",
+  "icon": "directions_car",
+  "entry": "dist/index.js",
+  "style": "dist/style.css"
+}
