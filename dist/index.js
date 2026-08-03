@@ -186,8 +186,6 @@
     }
   });
 
-  // Notificación de carga exitosa
-  api.env.showNotification('🧩 Formateador de Patentes 🚗 cargado correctamente', 'info');
   console.log('[Formateador Patentes] Plugin inicializado correctamente ✅');
 
 })();
